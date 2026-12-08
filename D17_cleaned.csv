@@ -1,0 +1,311 @@
+Record_ID,Recorded_Date,Group,Income_Thousands_PKR,Rent_Share_Pct,Household_Size,Site_Code,Initial_Estimate,Revised_Estimate,Location_District,Age_Years,Age_Group,Gender,Education_Level,Dwelling_Type,Lease_Type,Floor_Area_m2,Utility_Cost_PKR_Per_Month,Rooms_Count,Site_Name,Planned_Share,Month,Quarter,Rent_Rank,Cost_Burdened
+D17-0299,2025-01-01,Town,154.0,34.0,2.0,S,34,33,Multan,40,35–49,Prefer not to say,Postgraduate,Flat,Annual,85,11677,5,South office,0.3,2025-01,2025Q1,107.0,1.0
+D17-0070,2025-01-01,Metro,92.0,29.0,2.0,S,28,35,Multan,34,25–34,Woman,Bachelor degree,House,Monthly,73,9241,7,South office,0.3,2025-01,2025Q1,152.0,0.0
+D17-0077,2025-01-01,Village,194.0,29.0,4.0,C,35,30,Haripur,52,50–64,Woman,Secondary,Portion,Annual,45,16898,5,Central office,0.4,2025-01,2025Q1,152.0,0.0
+D17-0185,2025-01-03,Village,88.0,36.0,3.0,N,42,34,Haripur,24,18–24,Woman,Bachelor degree,Flat,Monthly,139,19477,6,North office,0.3,2025-01,2025Q1,87.0,1.0
+D17-0240,2025-01-07,Town,105.0,25.0,7.0,S,29,25,Haripur,33,25–34,Man,Higher secondary,Flat,Annual,120,7818,6,South office,0.3,2025-01,2025Q1,200.0,0.0
+D17-0129,2025-01-08,Town,198.0,14.0,5.0,N,12,18,Kasur,51,50–64,Woman,Primary or less,House,Monthly,108,15026,4,North office,0.3,2025-01,2025Q1,290.0,0.0
+D17-0182,2025-01-11,Village,,19.0,3.0,N,20,15,Kasur,40,35–49,Man,Postgraduate,Portion,Monthly,25,12888,7,North office,0.3,2025-01,2025Q1,267.0,0.0
+D17-0268,2025-01-13,Metro,94.0,29.0,2.0,N,30,24,Kasur,34,25–34,Woman,Diploma,House,Monthly,116,10122,6,North office,0.3,2025-01,2025Q1,152.0,0.0
+D17-0041,2025-01-13,Metro,142.0,25.0,4.0,C,21,31,Haripur,48,35–49,Woman,Higher secondary,Flat,Monthly,95,6512,2,Central office,0.4,2025-01,2025Q1,200.0,0.0
+D17-0310,2025-01-13,Village,80.0,40.0,6.0,S,47,39,Haripur,39,35–49,Woman,Higher secondary,Flat,Annual,44,6322,6,South office,0.3,2025-01,2025Q1,45.0,1.0
+D17-0306,2025-01-14,Village,179.0,19.0,10.0,C,14,20,Haripur,56,50–64,Man,Bachelor degree,Flat,Annual,152,16966,2,Central office,0.4,2025-01,2025Q1,267.0,0.0
+D17-0097,2025-01-18,Town,167.0,21.0,5.0,N,21,25,Kasur,55,50–64,Man,Secondary,Portion,Annual,153,20427,2,North office,0.3,2025-01,2025Q1,249.0,0.0
+D17-0145,2025-01-20,Metro,196.0,8.0,4.0,C,11,11,Haripur,60,50–64,Man,Bachelor degree,Flat,Monthly,171,9005,4,Central office,0.4,2025-01,2025Q1,303.0,0.0
+D17-0244,2025-01-20,Metro,57.0,42.0,8.0,C,36,40,Haripur,41,35–49,Man,Postgraduate,Portion,Monthly,135,9406,3,Central office,0.4,2025-01,2025Q1,32.0,1.0
+D17-0120,2025-01-21,Town,202.0,23.0,10.0,N,21,26,Kasur,76,65–80,Man,Secondary,Portion,Annual,123,4162,4,North office,0.3,2025-01,2025Q1,224.0,0.0
+D17-0013,2025-01-23,Town,149.0,30.0,9.0,C,29,31,Haripur,21,18–24,Woman,Diploma,Portion,Annual,105,13869,3,Central office,0.4,2025-01,2025Q1,141.0,0.0
+D17-0151,2025-01-24,Town,103.0,44.0,8.0,S,43,46,Sialkot,55,50–64,Woman,Secondary,Flat,Monthly,125,18400,3,South office,0.3,2025-01,2025Q1,19.0,1.0
+D17-0237,2025-01-26,Village,126.0,37.0,8.0,N,41,41,Haripur,46,35–49,Woman,Higher secondary,House,Monthly,164,21603,5,North office,0.3,2025-01,2025Q1,73.0,1.0
+D17-0176,2025-01-27,Village,119.0,35.0,3.0,N,34,30,Multan,49,35–49,Woman,Secondary,House,Annual,175,12680,3,North office,0.3,2025-01,2025Q1,98.0,1.0
+D17-0038,2025-01-29,Metro,51.0,22.0,3.0,S,26,18,Sialkot,40,35–49,Woman,Higher secondary,Flat,Annual,104,20338,2,South office,0.3,2025-01,2025Q1,235.0,0.0
+D17-0234,2025-01-30,Village,89.0,43.0,5.0,S,41,53,Sialkot,31,25–34,Woman,Postgraduate,House,Monthly,25,8615,3,South office,0.3,2025-01,2025Q1,25.0,1.0
+D17-0172,2025-01-30,Town,88.0,37.0,8.0,C,32,37,Sialkot,40,35–49,Woman,Diploma,House,Monthly,117,11951,6,Central office,0.4,2025-01,2025Q1,73.0,1.0
+D17-0236,2025-01-31,Metro,144.0,22.0,5.0,S,12,23,Haripur,52,50–64,Woman,Primary or less,Portion,Annual,117,11220,3,South office,0.3,2025-01,2025Q1,235.0,0.0
+D17-0277,2025-02-03,Town,209.0,28.0,1.0,S,23,31,Kasur,28,25–34,Man,Secondary,Portion,Monthly,135,8155,4,South office,0.3,2025-02,2025Q1,170.0,0.0
+D17-0207,2025-02-04,Town,65.0,40.0,7.0,S,42,40,Haripur,25,25–34,Woman,Secondary,Portion,Annual,99,11833,3,South office,0.3,2025-02,2025Q1,45.0,1.0
+D17-0075,2025-02-05,Town,219.0,24.0,4.0,S,21,29,Multan,31,25–34,Woman,Diploma,Portion,Monthly,94,8092,6,South office,0.3,2025-02,2025Q1,210.0,0.0
+D17-0079,2025-02-07,Metro,196.0,17.0,1.0,C,18,17,Multan,38,35–49,Man,Diploma,Flat,Monthly,122,13112,5,Central office,0.4,2025-02,2025Q1,279.0,0.0
+D17-0108,2025-02-07,Town,229.0,24.0,9.0,N,19,27,Sialkot,40,35–49,Man,Bachelor degree,Flat,Annual,131,21506,4,North office,0.3,2025-02,2025Q1,210.0,0.0
+D17-0009,2025-02-07,Town,65.0,42.0,3.0,C,42,39,Sialkot,37,35–49,Man,Postgraduate,Portion,Monthly,53,12535,4,Central office,0.4,2025-02,2025Q1,32.0,1.0
+D17-0102,2025-02-10,Village,61.0,34.0,3.0,C,26,27,Kasur,21,18–24,Woman,Higher secondary,Flat,Monthly,106,12849,4,Central office,0.4,2025-02,2025Q1,107.0,1.0
+D17-0204,2025-02-14,Metro,185.0,29.0,1.0,N,23,32,Haripur,61,50–64,Man,Postgraduate,Flat,Monthly,140,18665,5,North office,0.3,2025-02,2025Q1,152.0,0.0
+D17-0250,2025-02-15,Metro,159.0,19.0,6.0,N,16,18,Kasur,35,35–49,Woman,Diploma,Portion,Annual,209,15661,5,North office,0.3,2025-02,2025Q1,267.0,0.0
+D17-0119,2025-02-18,Metro,137.0,27.0,3.0,C,25,28,Haripur,36,35–49,Woman,Higher secondary,Flat,Annual,98,17285,6,Central office,0.4,2025-02,2025Q1,178.0,0.0
+D17-0103,2025-02-18,Town,98.0,42.0,1.0,N,30,46,Haripur,47,35–49,Woman,Primary or less,Flat,Annual,58,12443,2,North office,0.3,2025-02,2025Q1,32.0,1.0
+D17-0100,2025-02-19,Town,157.0,26.0,7.0,S,25,27,Kasur,47,35–49,Prefer not to say,Diploma,House,Annual,147,15706,4,South office,0.3,2025-02,2025Q1,187.0,0.0
+D17-0024,2025-02-19,Metro,171.0,20.0,4.0,C,19,22,Sialkot,36,35–49,Man,Higher secondary,Portion,Annual,183,6966,5,Central office,0.4,2025-02,2025Q1,258.0,0.0
+D17-0152,2025-02-20,Village,154.0,24.0,5.0,S,26,13,Multan,59,50–64,Man,Postgraduate,Portion,Monthly,85,8422,3,South office,0.3,2025-02,2025Q1,210.0,0.0
+D17-0092,2025-02-20,Metro,177.0,20.0,10.0,N,14,21,Haripur,36,35–49,Woman,Postgraduate,Portion,Monthly,152,8806,5,North office,0.3,2025-02,2025Q1,258.0,0.0
+D17-0223,2025-02-21,Metro,48.0,41.0,10.0,C,37,34,Sialkot,54,50–64,Woman,Secondary,House,Annual,184,17601,4,Central office,0.4,2025-02,2025Q1,41.0,1.0
+D17-0249,2025-02-21,Village,129.0,42.0,9.0,C,43,36,Sialkot,44,35–49,Woman,Primary or less,House,Annual,114,17362,4,Central office,0.4,2025-02,2025Q1,32.0,1.0
+D17-0295,2025-02-23,Village,160.0,29.0,7.0,N,32,28,Haripur,26,25–34,Man,Postgraduate,Flat,Monthly,90,17891,4,North office,0.3,2025-02,2025Q1,152.0,0.0
+D17-0052,2025-02-24,Village,197.0,23.0,2.0,N,26,20,Kasur,39,35–49,Man,Secondary,House,Monthly,83,17285,4,North office,0.3,2025-02,2025Q1,224.0,0.0
+D17-0290,2025-02-24,Town,212.0,23.0,9.0,N,30,16,Haripur,67,65–80,Man,Secondary,Portion,Annual,161,17045,6,North office,0.3,2025-02,2025Q1,224.0,0.0
+D17-0099,2025-02-25,Metro,122.0,34.0,1.0,C,30,26,Multan,45,35–49,Man,Postgraduate,House,Annual,153,15287,6,Central office,0.4,2025-02,2025Q1,107.0,1.0
+D17-0131,2025-02-26,Village,107.0,22.0,9.0,N,8,18,Kasur,38,35–49,Man,Secondary,Flat,Monthly,177,13574,5,North office,0.3,2025-02,2025Q1,235.0,0.0
+D17-0135,2025-03-06,Town,207.0,13.0,3.0,S,8,8,Sialkot,72,65–80,Woman,Diploma,Flat,Monthly,142,11813,3,South office,0.3,2025-03,2025Q1,293.0,0.0
+D17-0005,2025-03-08,Town,95.0,36.0,8.0,S,30,44,Sialkot,30,25–34,Woman,Higher secondary,Flat,Annual,45,20881,5,South office,0.3,2025-03,2025Q1,87.0,1.0
+D17-0023,2025-03-09,Metro,122.0,23.0,5.0,N,21,18,Sialkot,32,25–34,Woman,Postgraduate,Portion,Monthly,149,23004,4,North office,0.3,2025-03,2025Q1,224.0,0.0
+D17-0154,2025-03-10,Town,97.0,35.0,4.0,N,45,32,Kasur,32,25–34,Woman,Higher secondary,Flat,Annual,40,11832,4,North office,0.3,2025-03,2025Q1,98.0,1.0
+D17-0056,2025-03-11,Village,,49.0,10.0,N,57,52,Kasur,37,35–49,Woman,Higher secondary,Flat,Annual,188,10096,5,North office,0.3,2025-03,2025Q1,5.0,1.0
+D17-0294,2025-03-11,Town,107.0,25.0,7.0,C,26,25,Kasur,46,35–49,Man,Diploma,Flat,Monthly,137,16979,3,Central office,0.4,2025-03,2025Q1,200.0,0.0
+D17-0226,2025-03-13,Town,55.0,50.0,5.0,C,54,51,Sialkot,37,35–49,Woman,Diploma,House,Annual,104,14166,7,Central office,0.4,2025-03,2025Q1,4.0,1.0
+D17-0028,2025-03-15,Town,151.0,22.0,10.0,C,25,16,Sialkot,59,50–64,Man,Higher secondary,Portion,Monthly,98,10192,4,Central office,0.4,2025-03,2025Q1,235.0,0.0
+D17-0169,2025-03-16,Metro,117.0,31.0,6.0,C,34,37,Multan,28,25–34,Man,Diploma,Flat,Annual,152,20114,7,Central office,0.4,2025-03,2025Q1,134.0,1.0
+D17-0027,2025-03-18,Village,228.0,27.0,7.0,N,24,27,Multan,31,25–34,Prefer not to say,Diploma,House,Annual,202,6642,2,North office,0.3,2025-03,2025Q1,178.0,0.0
+D17-0040,2025-03-19,Town,55.0,38.0,6.0,N,28,38,Kasur,70,65–80,Man,Primary or less,Portion,Monthly,171,16678,4,North office,0.3,2025-03,2025Q1,63.0,1.0
+D17-0058,2025-03-20,Metro,86.0,21.0,6.0,N,29,18,Sialkot,46,35–49,Man,Diploma,House,Monthly,124,6667,6,North office,0.3,2025-03,2025Q1,249.0,0.0
+D17-0307,2025-03-24,Town,144.0,30.0,5.0,S,22,26,Kasur,45,35–49,Woman,Secondary,House,Annual,101,16434,3,South office,0.3,2025-03,2025Q1,141.0,0.0
+D17-0142,2025-03-28,Village,198.0,26.0,1.0,S,29,20,Multan,50,50–64,Man,Higher secondary,Flat,Annual,160,10145,4,South office,0.3,2025-03,2025Q1,187.0,0.0
+D17-0262,2025-03-28,Village,209.0,20.0,10.0,C,20,17,Kasur,30,25–34,Man,Secondary,Portion,Monthly,120,21036,4,Central office,0.4,2025-03,2025Q1,258.0,0.0
+D17-0110,2025-03-29,Town,110.0,42.0,2.0,N,52,44,Multan,51,50–64,Man,Postgraduate,House,Annual,101,15091,7,North office,0.3,2025-03,2025Q1,32.0,1.0
+D17-0022,2025-03-30,Village,141.0,35.0,2.0,N,39,38,Kasur,21,18–24,Man,Bachelor degree,Flat,Annual,200,15913,7,North office,0.3,2025-03,2025Q1,98.0,1.0
+D17-0089,2025-03-31,Metro,154.0,26.0,6.0,N,29,19,Haripur,30,25–34,Man,Bachelor degree,Flat,Monthly,120,15420,7,North office,0.3,2025-03,2025Q1,187.0,0.0
+D17-0164,2025-04-08,Metro,189.0,23.0,6.0,N,26,22,Multan,34,25–34,Man,Postgraduate,House,Monthly,59,10850,4,North office,0.3,2025-04,2025Q2,224.0,0.0
+D17-0081,2025-04-09,Metro,222.0,13.0,3.0,C,19,8,Kasur,39,35–49,Man,Postgraduate,House,Annual,175,16731,6,Central office,0.4,2025-04,2025Q2,293.0,0.0
+D17-0144,2025-04-10,Town,64.0,44.0,1.0,C,35,44,Sialkot,69,65–80,Man,Primary or less,Portion,Annual,82,14348,4,Central office,0.4,2025-04,2025Q2,19.0,1.0
+D17-0274,2025-04-15,Metro,199.0,20.0,4.0,S,16,22,Kasur,40,35–49,Man,Higher secondary,Flat,Monthly,174,11077,5,South office,0.3,2025-04,2025Q2,258.0,0.0
+D17-0231,2025-04-15,Village,189.0,29.0,3.0,C,28,29,Haripur,33,25–34,Woman,Bachelor degree,Flat,Monthly,168,20230,4,Central office,0.4,2025-04,2025Q2,152.0,0.0
+D17-0213,2025-04-17,Village,99.0,40.0,3.0,C,43,46,Kasur,64,50–64,Man,Primary or less,House,Monthly,89,9021,5,Central office,0.4,2025-04,2025Q2,45.0,1.0
+D17-0084,2025-04-20,Metro,132.0,30.0,9.0,S,29,24,Sialkot,71,65–80,Prefer not to say,Secondary,Flat,Annual,53,14596,4,South office,0.3,2025-04,2025Q2,141.0,0.0
+D17-0057,2025-04-20,Town,126.0,43.0,9.0,N,47,44,Multan,25,25–34,Man,Primary or less,Flat,Monthly,83,6863,8,North office,0.3,2025-04,2025Q2,25.0,1.0
+D17-0227,2025-04-21,Town,165.0,15.0,6.0,N,24,14,Multan,73,65–80,Man,Higher secondary,Portion,Monthly,89,16966,6,North office,0.3,2025-04,2025Q2,286.0,0.0
+D17-0198,2025-04-21,Town,148.0,26.0,6.0,N,21,24,Kasur,31,25–34,Man,Secondary,Flat,Annual,73,13505,6,North office,0.3,2025-04,2025Q2,187.0,0.0
+D17-0276,2025-04-23,Village,34.0,37.0,1.0,N,32,33,Haripur,42,35–49,Woman,Postgraduate,Portion,Monthly,25,14321,1,North office,0.3,2025-04,2025Q2,73.0,1.0
+D17-0187,2025-04-23,Metro,128.0,32.0,10.0,C,26,36,Sialkot,70,65–80,Man,Postgraduate,Flat,Monthly,92,8688,5,Central office,0.4,2025-04,2025Q2,125.0,1.0
+D17-0132,2025-04-25,Metro,191.0,22.0,7.0,N,16,19,Multan,70,65–80,Woman,Bachelor degree,Flat,Monthly,151,6769,2,North office,0.3,2025-04,2025Q2,235.0,0.0
+D17-0267,2025-04-26,Village,,19.0,10.0,N,13,20,Kasur,57,50–64,Woman,Secondary,Portion,Monthly,86,5221,6,North office,0.3,2025-04,2025Q2,267.0,0.0
+D17-0048,2025-04-27,Metro,147.0,,7.0,C,20,22,Multan,62,50–64,Woman,Primary or less,Flat,Annual,89,5760,4,Central office,0.4,2025-04,2025Q2,,
+D17-0043,2025-04-27,Village,136.0,40.0,1.0,S,38,37,Haripur,39,35–49,Man,Postgraduate,Flat,Annual,87,11065,7,South office,0.3,2025-04,2025Q2,45.0,1.0
+D17-0111,2025-04-27,Metro,109.0,22.0,3.0,C,21,22,Multan,37,35–49,Woman,Higher secondary,Flat,Monthly,64,4411,2,Central office,0.4,2025-04,2025Q2,235.0,0.0
+D17-0209,2025-04-28,Town,173.0,27.0,6.0,C,19,28,Sialkot,33,25–34,Man,Postgraduate,Portion,Monthly,117,6405,4,Central office,0.4,2025-04,2025Q2,178.0,0.0
+D17-0096,2025-04-29,Town,129.0,43.0,1.0,C,34,43,Multan,71,65–80,Woman,Postgraduate,Portion,Annual,131,19590,5,Central office,0.4,2025-04,2025Q2,25.0,1.0
+D17-0063,2025-04-29,Village,87.0,32.0,2.0,N,30,30,Haripur,21,18–24,Man,Bachelor degree,Flat,Annual,80,15462,2,North office,0.3,2025-04,2025Q2,125.0,1.0
+D17-0257,2025-04-30,Town,195.0,24.0,10.0,S,20,29,Multan,27,25–34,Man,Higher secondary,House,Annual,115,16811,3,South office,0.3,2025-04,2025Q2,210.0,0.0
+D17-0017,2025-05-01,Town,154.0,24.0,1.0,S,15,28,Haripur,27,25–34,Man,Secondary,Flat,Annual,110,9106,3,South office,0.3,2025-05,2025Q2,210.0,0.0
+D17-0293,2025-05-02,Town,126.0,39.0,4.0,C,44,42,Sialkot,33,25–34,Woman,Postgraduate,Flat,Annual,82,15786,5,Central office,0.4,2025-05,2025Q2,57.0,1.0
+D17-0030,2025-05-03,Village,191.0,,7.0,N,26,26,Sialkot,65,65–80,Man,Secondary,House,Annual,70,15878,5,North office,0.3,2025-05,2025Q2,,
+D17-0107,2025-05-03,Village,108.0,39.0,8.0,C,35,38,Sialkot,41,35–49,Woman,Higher secondary,House,Annual,146,16006,3,Central office,0.4,2025-05,2025Q2,57.0,1.0
+D17-0256,2025-05-03,Village,135.0,32.0,3.0,S,37,40,Kasur,30,25–34,Man,Higher secondary,Portion,Annual,83,20372,7,South office,0.3,2025-05,2025Q2,125.0,1.0
+D17-0011,2025-05-04,Metro,168.0,32.0,5.0,S,22,33,Sialkot,29,25–34,Man,Higher secondary,House,Monthly,154,5953,2,South office,0.3,2025-05,2025Q2,125.0,1.0
+D17-0261,2025-05-04,Metro,64.0,29.0,6.0,N,26,27,Multan,53,50–64,Man,Secondary,House,Monthly,118,14110,5,North office,0.3,2025-05,2025Q2,152.0,0.0
+D17-0243,2025-05-04,Metro,213.0,27.0,8.0,C,21,28,Sialkot,49,35–49,Man,Postgraduate,House,Annual,97,16932,2,Central office,0.4,2025-05,2025Q2,178.0,0.0
+D17-0020,2025-05-05,Metro,221.0,14.0,7.0,S,21,14,Sialkot,28,25–34,Woman,Bachelor degree,Portion,Annual,185,2559,6,South office,0.3,2025-05,2025Q2,290.0,0.0
+D17-0253,2025-05-09,Metro,194.0,19.0,8.0,S,19,23,Sialkot,33,25–34,Woman,Postgraduate,House,Annual,177,6718,6,South office,0.3,2025-05,2025Q2,267.0,0.0
+D17-0123,2025-05-10,Metro,210.0,8.0,3.0,C,8,8,Kasur,57,50–64,Man,Diploma,Portion,Monthly,182,7773,3,Central office,0.4,2025-05,2025Q2,303.0,0.0
+D17-0281,2025-05-11,Town,112.0,34.0,4.0,C,34,35,Multan,25,25–34,Prefer not to say,Primary or less,House,Annual,92,12226,5,Central office,0.4,2025-05,2025Q2,107.0,1.0
+D17-0224,2025-05-13,Village,171.0,16.0,4.0,N,16,20,Multan,72,65–80,Nonbinary,Diploma,Flat,Annual,98,18783,2,North office,0.3,2025-05,2025Q2,282.0,0.0
+D17-0016,2025-05-15,Village,59.0,48.0,3.0,N,47,48,Kasur,27,25–34,Woman,Bachelor degree,Flat,Annual,87,7101,6,North office,0.3,2025-05,2025Q2,10.0,1.0
+D17-0292,2025-05-17,Town,167.0,29.0,8.0,N,40,31,Sialkot,73,65–80,Woman,Postgraduate,Portion,Annual,111,9046,2,North office,0.3,2025-05,2025Q2,152.0,0.0
+D17-0155,2025-05-19,Metro,104.0,22.0,4.0,C,8,21,Sialkot,66,65–80,Man,Secondary,Portion,Monthly,76,11005,6,Central office,0.4,2025-05,2025Q2,235.0,0.0
+D17-0018,2025-05-19,Metro,86.0,35.0,10.0,C,29,39,Sialkot,70,65–80,Woman,Higher secondary,House,Monthly,26,17784,6,Central office,0.4,2025-05,2025Q2,98.0,1.0
+D17-0136,2025-05-20,Village,68.0,38.0,,N,45,36,Kasur,45,35–49,Woman,Diploma,House,Annual,37,7970,3,North office,0.3,2025-05,2025Q2,63.0,1.0
+D17-0090,2025-05-20,Town,175.0,26.0,7.0,C,38,27,Multan,21,18–24,Woman,Higher secondary,Flat,Monthly,140,14886,4,Central office,0.4,2025-05,2025Q2,187.0,0.0
+D17-0034,2025-05-24,Town,137.0,23.0,10.0,N,25,24,Haripur,39,35–49,Man,Diploma,Portion,Monthly,85,16526,5,North office,0.3,2025-05,2025Q2,224.0,0.0
+D17-0010,2025-05-24,Village,145.0,29.0,9.0,N,31,32,Kasur,41,35–49,Man,Diploma,Portion,Annual,150,7227,3,North office,0.3,2025-05,2025Q2,152.0,0.0
+D17-0091,2025-05-26,Village,174.0,27.0,3.0,N,26,21,Multan,64,50–64,Woman,Bachelor degree,Portion,Monthly,97,5438,3,North office,0.3,2025-05,2025Q2,178.0,0.0
+D17-0203,2025-05-27,Metro,78.0,27.0,3.0,S,28,28,Kasur,26,25–34,Woman,Postgraduate,Flat,Monthly,48,13788,3,South office,0.3,2025-05,2025Q2,178.0,0.0
+D17-0266,2025-05-28,Town,187.0,24.0,1.0,C,23,27,Multan,30,25–34,Woman,Diploma,House,Annual,152,20041,5,Central office,0.4,2025-05,2025Q2,210.0,0.0
+D17-0239,2025-05-29,Town,107.0,37.0,6.0,S,36,36,Multan,59,50–64,Woman,Diploma,Portion,Monthly,92,16756,6,South office,0.3,2025-05,2025Q2,73.0,1.0
+D17-0138,2025-05-29,Town,85.0,34.0,7.0,C,24,29,Kasur,33,25–34,Woman,Bachelor degree,Flat,Monthly,68,5851,5,Central office,0.4,2025-05,2025Q2,107.0,1.0
+D17-0184,2025-06-02,Metro,108.0,40.0,10.0,C,38,39,Haripur,32,25–34,Woman,Higher secondary,Flat,Monthly,90,10426,3,Central office,0.4,2025-06,2025Q2,45.0,1.0
+D17-0051,2025-06-03,Village,69.0,,3.0,N,34,21,Multan,70,65–80,Prefer not to say,Diploma,House,Monthly,29,14742,4,North office,0.3,2025-06,2025Q2,,
+D17-0235,2025-06-03,Town,75.0,36.0,5.0,S,38,38,Kasur,58,50–64,Woman,Primary or less,Portion,Monthly,50,21434,7,South office,0.3,2025-06,2025Q2,87.0,1.0
+D17-0251,2025-06-03,Village,114.0,38.0,8.0,S,51,36,Multan,72,65–80,Woman,Primary or less,Portion,Annual,149,5742,4,South office,0.3,2025-06,2025Q2,63.0,1.0
+D17-0106,2025-06-04,Town,104.0,26.0,2.0,S,32,21,Kasur,42,35–49,Woman,Primary or less,Flat,Annual,90,11969,4,South office,0.3,2025-06,2025Q2,187.0,0.0
+D17-0191,2025-06-04,Town,194.0,21.0,3.0,S,23,16,Kasur,49,35–49,Man,Postgraduate,Portion,Annual,162,4914,5,South office,0.3,2025-06,2025Q2,249.0,0.0
+D17-0221,2025-06-05,Town,158.0,29.0,9.0,S,21,22,Kasur,42,35–49,Woman,Bachelor degree,Flat,Monthly,140,21893,6,South office,0.3,2025-06,2025Q2,152.0,0.0
+D17-0214,2025-06-07,Village,101.0,38.0,8.0,C,36,34,Sialkot,72,65–80,Woman,Primary or less,House,Monthly,25,17327,5,Central office,0.4,2025-06,2025Q2,63.0,1.0
+D17-0222,2025-06-07,Metro,156.0,30.0,8.0,C,37,32,Multan,51,50–64,Man,Bachelor degree,Flat,Annual,106,14072,6,Central office,0.4,2025-06,2025Q2,141.0,0.0
+D17-0093,2025-06-07,Town,156.0,22.0,6.0,N,21,24,Multan,62,50–64,Woman,Diploma,Portion,Annual,84,22687,3,North office,0.3,2025-06,2025Q2,235.0,0.0
+D17-0037,2025-06-07,Village,120.0,47.0,2.0,S,34,48,Sialkot,72,65–80,Man,Higher secondary,Portion,Annual,69,7642,3,South office,0.3,2025-06,2025Q2,11.0,1.0
+D17-0238,2025-06-12,Town,37.0,47.0,4.0,C,41,48,Multan,63,50–64,Woman,Higher secondary,House,Annual,45,19100,6,Central office,0.4,2025-06,2025Q2,11.0,1.0
+D17-0287,2025-06-13,Town,157.0,26.0,6.0,C,25,26,Haripur,39,35–49,Man,Secondary,Flat,Annual,92,16744,6,Central office,0.4,2025-06,2025Q2,187.0,0.0
+D17-0218,2025-06-15,Metro,204.0,18.0,9.0,C,15,18,Kasur,38,35–49,Woman,Postgraduate,Flat,Monthly,130,14792,4,Central office,0.4,2025-06,2025Q2,275.0,0.0
+D17-0190,2025-06-15,Town,157.0,22.0,7.0,C,26,17,Kasur,66,65–80,Man,Postgraduate,House,Monthly,125,17710,2,Central office,0.4,2025-06,2025Q2,235.0,0.0
+D17-0303,2025-06-16,Town,73.0,42.0,10.0,N,36,36,Kasur,29,25–34,Man,Primary or less,Portion,Annual,209,11525,6,North office,0.3,2025-06,2025Q2,32.0,1.0
+D17-0196,2025-06-17,Town,40.0,34.0,2.0,S,28,35,Sialkot,35,35–49,Woman,Bachelor degree,Portion,Monthly,132,4887,5,South office,0.3,2025-06,2025Q2,107.0,1.0
+D17-0202,2025-06-20,Town,129.0,37.0,8.0,N,33,37,Sialkot,40,35–49,Man,Postgraduate,Portion,Monthly,141,2647,3,North office,0.3,2025-06,2025Q2,73.0,1.0
+D17-0114,2025-06-20,Village,103.0,36.0,2.0,N,33,40,Sialkot,63,50–64,Woman,Secondary,Portion,Annual,77,20773,5,North office,0.3,2025-06,2025Q2,87.0,1.0
+D17-0233,2025-06-21,Village,222.0,28.0,1.0,N,14,27,Sialkot,36,35–49,Man,Primary or less,House,Annual,151,15977,3,North office,0.3,2025-06,2025Q2,170.0,0.0
+D17-0117,2025-06-22,Metro,89.0,35.0,3.0,N,35,38,Kasur,43,35–49,Woman,Secondary,House,Annual,106,10564,4,North office,0.3,2025-06,2025Q2,98.0,1.0
+D17-0220,2025-06-22,Metro,124.0,40.0,9.0,S,53,39,Multan,37,35–49,Woman,Higher secondary,House,Annual,133,14313,5,South office,0.3,2025-06,2025Q2,45.0,1.0
+D17-0301,2025-06-23,Metro,155.0,30.0,9.0,N,26,28,Multan,43,35–49,Woman,Primary or less,Flat,Monthly,134,11036,3,North office,0.3,2025-06,2025Q2,141.0,0.0
+D17-0124,2025-06-24,Town,162.0,32.0,5.0,C,44,31,Haripur,43,35–49,Woman,Secondary,Portion,Annual,181,15653,4,Central office,0.4,2025-06,2025Q2,125.0,1.0
+D17-0302,2025-06-28,Village,75.0,31.0,6.0,N,37,29,Multan,50,50–64,Man,Primary or less,Portion,Monthly,157,7137,3,North office,0.3,2025-06,2025Q2,134.0,1.0
+D17-0088,2025-06-28,Town,71.0,32.0,2.0,C,33,32,Haripur,44,35–49,Man,Diploma,Portion,Annual,74,9748,2,Central office,0.4,2025-06,2025Q2,125.0,1.0
+D17-0068,2025-06-29,Village,155.0,24.0,5.0,C,25,32,Sialkot,49,35–49,Man,Diploma,Portion,Monthly,156,4637,5,Central office,0.4,2025-06,2025Q2,210.0,0.0
+D17-0127,2025-06-30,Metro,79.0,36.0,3.0,N,36,38,Haripur,32,25–34,Man,Higher secondary,Portion,Annual,114,5537,3,North office,0.3,2025-06,2025Q2,87.0,1.0
+D17-0021,2025-07-04,Village,54.0,46.0,2.0,S,48,47,Sialkot,45,35–49,Woman,Higher secondary,Flat,Monthly,109,8769,2,South office,0.3,2025-07,2025Q3,15.0,1.0
+D17-0094,2025-07-05,Village,217.0,23.0,1.0,C,16,30,Multan,35,35–49,Woman,Postgraduate,Portion,Monthly,114,8240,7,Central office,0.4,2025-07,2025Q3,224.0,0.0
+D17-0066,2025-07-07,Metro,47.0,37.0,1.0,C,45,42,Haripur,27,25–34,Woman,Secondary,Flat,Monthly,78,14596,3,Central office,0.4,2025-07,2025Q3,73.0,1.0
+D17-0065,2025-07-08,Metro,183.0,16.0,4.0,C,17,16,Sialkot,28,25–34,Woman,Secondary,House,Annual,129,13851,6,Central office,0.4,2025-07,2025Q3,282.0,0.0
+D17-0126,2025-07-08,Village,197.0,36.0,10.0,N,36,31,Haripur,66,65–80,Man,Secondary,Portion,Annual,119,12307,4,North office,0.3,2025-07,2025Q3,87.0,1.0
+D17-0049,2025-07-09,Metro,185.0,31.0,8.0,C,28,34,Haripur,57,50–64,Woman,Diploma,Portion,Monthly,118,16755,5,Central office,0.4,2025-07,2025Q3,134.0,1.0
+D17-0296,2025-07-11,Village,162.0,33.0,8.0,C,26,29,Haripur,69,65–80,Man,Diploma,Portion,Annual,140,16969,5,Central office,0.4,2025-07,2025Q3,120.0,1.0
+D17-0291,2025-07-13,Metro,105.0,30.0,2.0,C,30,36,Sialkot,64,50–64,Man,Primary or less,Flat,Monthly,147,14868,2,Central office,0.4,2025-07,2025Q3,141.0,0.0
+D17-0159,2025-07-13,Town,222.0,12.0,10.0,S,15,12,Sialkot,53,50–64,Man,Secondary,House,Annual,162,16575,4,South office,0.3,2025-07,2025Q3,300.0,0.0
+D17-0125,2025-07-16,Village,143.0,34.0,6.0,C,29,32,Multan,57,50–64,Man,Diploma,House,Annual,118,6597,6,Central office,0.4,2025-07,2025Q3,107.0,1.0
+D17-0039,2025-07-17,Village,45.0,51.0,4.0,C,58,51,Kasur,47,35–49,Man,Higher secondary,Flat,Annual,84,16439,5,Central office,0.4,2025-07,2025Q3,3.0,1.0
+D17-0193,2025-07-23,Metro,160.0,29.0,8.0,N,39,29,Kasur,62,50–64,Woman,Primary or less,Flat,Monthly,127,19028,2,North office,0.3,2025-07,2025Q3,152.0,0.0
+D17-0060,2025-07-25,Town,87.0,33.0,2.0,C,24,36,Haripur,22,18–24,Woman,Secondary,House,Monthly,55,12485,3,Central office,0.4,2025-07,2025Q3,120.0,1.0
+D17-0309,2025-07-25,Metro,,16.0,4.0,N,16,13,Multan,22,18–24,Nonbinary,Higher secondary,Portion,Monthly,164,15177,4,North office,0.3,2025-07,2025Q3,282.0,0.0
+D17-0286,2025-07-25,Town,136.0,20.0,9.0,N,15,19,Multan,50,50–64,Woman,Postgraduate,Portion,Monthly,152,15310,6,North office,0.3,2025-07,2025Q3,258.0,0.0
+D17-0087,2025-07-26,Town,70.0,36.0,6.0,S,31,39,Multan,42,35–49,Woman,Postgraduate,Flat,Monthly,81,21447,4,South office,0.3,2025-07,2025Q3,87.0,1.0
+D17-0085,2025-07-27,Village,44.0,42.0,4.0,S,53,44,Multan,28,25–34,Woman,Higher secondary,Flat,Annual,46,8339,3,South office,0.3,2025-07,2025Q3,32.0,1.0
+D17-0197,2025-07-28,Metro,155.0,25.0,7.0,N,28,27,Haripur,39,35–49,Woman,Higher secondary,Flat,Annual,154,7098,4,North office,0.3,2025-07,2025Q3,200.0,0.0
+D17-0280,2025-07-28,Town,117.0,32.0,5.0,S,46,41,Kasur,65,65–80,Man,Primary or less,House,Monthly,104,17228,6,South office,0.3,2025-07,2025Q3,125.0,1.0
+D17-0082,2025-07-28,Village,48.0,47.0,6.0,N,50,49,Multan,63,50–64,Man,Primary or less,Flat,Monthly,47,13078,7,North office,0.3,2025-07,2025Q3,11.0,1.0
+D17-0208,2025-07-29,Village,96.0,39.0,4.0,C,44,38,Sialkot,64,50–64,Woman,Bachelor degree,Portion,Monthly,126,24445,6,Central office,0.4,2025-07,2025Q3,57.0,1.0
+D17-0115,2025-07-29,Town,168.0,29.0,8.0,S,25,24,Kasur,32,25–34,Woman,Postgraduate,House,Monthly,163,17232,3,South office,0.3,2025-07,2025Q3,152.0,0.0
+D17-0042,2025-07-30,Metro,175.0,23.0,5.0,S,28,20,Multan,56,50–64,Woman,Diploma,Portion,Monthly,178,16605,6,South office,0.3,2025-07,2025Q3,224.0,0.0
+D17-0019,2025-07-30,Town,178.0,24.0,9.0,C,28,23,Kasur,44,35–49,Woman,Higher secondary,Portion,Annual,146,21998,6,Central office,0.4,2025-07,2025Q3,210.0,0.0
+D17-0045,2025-07-31,Metro,75.0,30.0,8.0,C,24,25,Sialkot,44,35–49,Woman,Secondary,House,Monthly,85,13029,4,Central office,0.4,2025-07,2025Q3,141.0,0.0
+D17-0270,2025-08-01,Metro,144.0,20.0,9.0,C,16,23,Kasur,53,50–64,Man,Primary or less,Portion,Annual,153,18204,6,Central office,0.4,2025-08,2025Q3,258.0,0.0
+D17-0026,2025-08-02,Village,116.0,30.0,4.0,C,18,30,Multan,75,65–80,Woman,Secondary,Flat,Monthly,120,18377,2,Central office,0.4,2025-08,2025Q3,141.0,0.0
+D17-0194,2025-08-02,Town,99.0,34.0,7.0,S,47,32,Kasur,48,35–49,Woman,Bachelor degree,Flat,Annual,103,17505,5,South office,0.3,2025-08,2025Q3,107.0,1.0
+D17-0078,2025-08-02,Town,155.0,37.0,10.0,C,39,38,Haripur,34,25–34,Man,Diploma,Flat,Annual,115,8738,4,Central office,0.4,2025-08,2025Q3,73.0,1.0
+D17-0029,2025-08-05,Village,116.0,34.0,5.0,C,33,32,Sialkot,30,25–34,Man,Higher secondary,House,Annual,118,6460,5,Central office,0.4,2025-08,2025Q3,107.0,1.0
+D17-0001,2025-08-05,Town,140.0,29.0,8.0,N,31,22,Sialkot,42,35–49,Man,Higher secondary,House,Monthly,100,4049,4,North office,0.3,2025-08,2025Q3,152.0,0.0
+D17-0122,2025-08-05,Metro,175.0,24.0,5.0,N,24,22,Kasur,51,50–64,Man,Secondary,Flat,Annual,79,17787,5,North office,0.3,2025-08,2025Q3,210.0,0.0
+D17-0263,2025-08-05,Town,59.0,,9.0,C,30,32,Kasur,53,50–64,Man,Primary or less,Portion,Monthly,103,10565,6,Central office,0.4,2025-08,2025Q3,,
+D17-0279,2025-08-05,Metro,234.0,13.0,4.0,N,18,13,Sialkot,33,25–34,Man,Postgraduate,Portion,Monthly,198,5373,6,North office,0.3,2025-08,2025Q3,293.0,0.0
+D17-0217,2025-08-05,Town,218.0,14.0,9.0,C,14,11,Kasur,53,50–64,Woman,Higher secondary,Portion,Monthly,126,22821,6,Central office,0.4,2025-08,2025Q3,290.0,0.0
+D17-0112,2025-08-06,Town,125.0,31.0,5.0,C,27,31,Multan,47,35–49,Man,Diploma,Portion,Monthly,173,8553,5,Central office,0.4,2025-08,2025Q3,134.0,1.0
+D17-0069,2025-08-06,Town,164.0,18.0,2.0,S,16,24,Kasur,56,50–64,Woman,Higher secondary,House,Monthly,72,20145,4,South office,0.3,2025-08,2025Q3,275.0,0.0
+D17-0053,2025-08-07,Town,42.0,40.0,10.0,N,45,37,Kasur,55,50–64,Nonbinary,Postgraduate,Flat,Monthly,92,16112,4,North office,0.3,2025-08,2025Q3,45.0,1.0
+D17-0285,2025-08-08,Town,209.0,11.0,4.0,C,12,8,Haripur,20,18–24,Woman,Higher secondary,Flat,Annual,201,16288,4,Central office,0.4,2025-08,2025Q3,301.0,0.0
+D17-0259,2025-08-09,Metro,163.0,21.0,5.0,N,29,13,Sialkot,62,50–64,Woman,Primary or less,House,Monthly,211,9138,2,North office,0.3,2025-08,2025Q3,249.0,0.0
+D17-0031,2025-08-10,Village,54.0,44.0,3.0,C,42,49,Haripur,47,35–49,Woman,Secondary,Flat,Annual,93,13995,6,Central office,0.4,2025-08,2025Q3,19.0,1.0
+D17-0215,2025-08-10,Town,145.0,33.0,4.0,N,32,31,Sialkot,60,50–64,Woman,Higher secondary,Flat,Monthly,121,19689,4,North office,0.3,2025-08,2025Q3,120.0,1.0
+D17-0128,2025-08-12,Village,88.0,41.0,7.0,N,41,39,Haripur,28,25–34,Woman,Secondary,Portion,Annual,71,22401,4,North office,0.3,2025-08,2025Q3,41.0,1.0
+D17-0032,2025-08-12,Metro,131.0,27.0,6.0,C,21,32,Sialkot,43,35–49,Man,Primary or less,Flat,Annual,109,8608,6,Central office,0.4,2025-08,2025Q3,178.0,0.0
+D17-0140,2025-08-12,Metro,214.0,13.0,4.0,C,20,11,Kasur,51,50–64,Man,Secondary,House,Annual,112,20874,5,Central office,0.4,2025-08,2025Q3,293.0,0.0
+D17-0181,2025-08-12,Town,222.0,8.0,9.0,N,8,8,Kasur,34,25–34,Man,Diploma,House,Monthly,137,9051,7,North office,0.3,2025-08,2025Q3,303.0,0.0
+D17-0141,2025-08-12,Town,94.0,38.0,5.0,C,37,44,Kasur,48,35–49,Man,Secondary,Flat,Annual,28,9135,2,Central office,0.4,2025-08,2025Q3,63.0,1.0
+D17-0046,2025-08-13,Village,60.0,47.0,6.0,N,54,49,Kasur,46,35–49,Woman,Bachelor degree,Flat,Monthly,95,10186,6,North office,0.3,2025-08,2025Q3,11.0,1.0
+D17-0275,2025-08-14,Town,176.0,29.0,1.0,N,35,33,Sialkot,44,35–49,Man,Postgraduate,House,Annual,90,10951,5,North office,0.3,2025-08,2025Q3,152.0,0.0
+D17-0153,2025-08-16,Town,195.0,29.0,2.0,C,25,29,Kasur,59,50–64,Man,Postgraduate,Flat,Monthly,116,20817,4,Central office,0.4,2025-08,2025Q3,152.0,0.0
+D17-0015,2025-08-16,Town,136.0,37.0,6.0,S,36,32,Haripur,55,50–64,Woman,Bachelor degree,House,Annual,27,12327,6,South office,0.3,2025-08,2025Q3,73.0,1.0
+D17-0305,2025-08-17,Village,51.0,28.0,9.0,C,38,32,Haripur,60,50–64,Woman,Diploma,Portion,Annual,42,22633,7,Central office,0.4,2025-08,2025Q3,170.0,0.0
+D17-0098,2025-08-17,Metro,95.0,20.0,8.0,C,8,17,Sialkot,61,50–64,Nonbinary,Postgraduate,Portion,Annual,63,13318,3,Central office,0.4,2025-08,2025Q3,258.0,0.0
+D17-0133,2025-08-18,Village,140.0,40.0,5.0,N,37,36,Multan,39,35–49,Nonbinary,Postgraduate,Portion,Annual,123,8521,5,North office,0.3,2025-08,2025Q3,45.0,1.0
+D17-0071,2025-08-21,Town,67.0,31.0,5.0,C,29,33,Sialkot,34,25–34,Woman,Secondary,Portion,Monthly,25,16509,6,Central office,0.4,2025-08,2025Q3,134.0,1.0
+D17-0139,2025-08-23,Village,73.0,44.0,,S,47,37,Kasur,46,35–49,Man,Primary or less,House,Annual,114,12554,7,South office,0.3,2025-08,2025Q3,19.0,1.0
+D17-0273,2025-08-24,Town,182.0,25.0,9.0,C,16,24,Kasur,42,35–49,Man,Diploma,Portion,Monthly,80,13912,7,Central office,0.4,2025-08,2025Q3,200.0,0.0
+D17-0134,2025-08-24,Metro,119.0,38.0,1.0,N,35,40,Haripur,46,35–49,Man,Higher secondary,Flat,Monthly,71,18699,6,North office,0.3,2025-08,2025Q3,63.0,1.0
+D17-0104,2025-08-25,Village,96.0,36.0,4.0,S,42,43,Haripur,39,35–49,Woman,Postgraduate,Flat,Annual,121,17327,6,South office,0.3,2025-08,2025Q3,87.0,1.0
+D17-0186,2025-08-25,Town,163.0,37.0,2.0,N,52,43,Sialkot,38,35–49,Man,Postgraduate,Flat,Annual,170,16959,4,North office,0.3,2025-08,2025Q3,73.0,1.0
+D17-0252,2025-08-27,Village,83.0,42.0,6.0,N,46,41,Haripur,38,35–49,Man,Bachelor degree,Portion,Monthly,144,22353,5,North office,0.3,2025-08,2025Q3,32.0,1.0
+D17-0044,2025-08-27,Village,50.0,49.0,4.0,C,38,48,Multan,43,35–49,Man,Higher secondary,Portion,Annual,86,11056,6,Central office,0.4,2025-08,2025Q3,5.0,1.0
+D17-0116,2025-08-29,Town,165.0,24.0,4.0,S,30,27,Kasur,33,25–34,Woman,Bachelor degree,Flat,Monthly,146,11098,5,South office,0.3,2025-08,2025Q3,210.0,0.0
+D17-0255,2025-09-01,Metro,27.0,41.0,4.0,N,40,46,Haripur,68,65–80,Man,Secondary,Flat,Annual,54,13552,5,North office,0.3,2025-09,2025Q3,41.0,1.0
+D17-0278,2025-09-02,Metro,51.0,39.0,2.0,C,49,33,Multan,66,65–80,Man,Secondary,Flat,Monthly,85,12715,6,Central office,0.4,2025-09,2025Q3,57.0,1.0
+D17-0080,2025-09-02,Town,87.0,35.0,3.0,C,36,30,Haripur,26,25–34,Man,Higher secondary,Flat,Monthly,57,15928,6,Central office,0.4,2025-09,2025Q3,98.0,1.0
+D17-0109,2025-09-02,Village,77.0,52.0,9.0,N,54,52,Kasur,32,25–34,Woman,Secondary,Flat,Monthly,175,18253,7,North office,0.3,2025-09,2025Q3,2.0,1.0
+D17-0002,2025-09-03,Town,150.0,18.0,3.0,S,19,26,Multan,39,35–49,Woman,Primary or less,Flat,Annual,107,6341,3,South office,0.3,2025-09,2025Q3,275.0,0.0
+D17-0180,2025-09-04,Metro,74.0,38.0,4.0,C,36,41,Sialkot,63,50–64,Woman,Diploma,Flat,Monthly,77,14404,7,Central office,0.4,2025-09,2025Q3,63.0,1.0
+D17-0219,2025-09-05,Village,109.0,37.0,4.0,C,37,37,Multan,61,50–64,Woman,Secondary,Flat,Monthly,96,4712,5,Central office,0.4,2025-09,2025Q3,73.0,1.0
+D17-0012,2025-09-05,Town,58.0,33.0,7.0,N,36,40,Multan,41,35–49,Man,Secondary,Flat,Monthly,25,15363,4,North office,0.3,2025-09,2025Q3,120.0,1.0
+D17-0121,2025-09-05,Metro,71.0,28.0,8.0,C,27,22,Kasur,46,35–49,Man,Bachelor degree,Flat,Annual,38,10002,6,Central office,0.4,2025-09,2025Q3,170.0,0.0
+D17-0072,2025-09-07,Town,205.0,25.0,5.0,C,24,27,Multan,60,50–64,Man,Bachelor degree,Flat,Annual,112,19830,5,Central office,0.4,2025-09,2025Q3,200.0,0.0
+D17-0150,2025-09-08,Metro,213.0,15.0,9.0,S,19,17,Multan,27,25–34,Woman,Secondary,Flat,Annual,198,3116,5,South office,0.3,2025-09,2025Q3,286.0,0.0
+D17-0143,2025-09-11,Town,170.0,22.0,9.0,S,35,24,Multan,75,65–80,Nonbinary,Postgraduate,House,Monthly,92,18010,2,South office,0.3,2025-09,2025Q3,235.0,0.0
+D17-0254,2025-09-11,Metro,104.0,32.0,3.0,S,30,37,Sialkot,46,35–49,Woman,Postgraduate,House,Monthly,116,4806,2,South office,0.3,2025-09,2025Q3,125.0,1.0
+D17-0283,2025-09-15,Metro,198.0,17.0,9.0,S,18,19,Haripur,30,25–34,Man,Primary or less,Portion,Monthly,83,12818,3,South office,0.3,2025-09,2025Q3,279.0,0.0
+D17-0212,2025-09-15,Town,71.0,45.0,8.0,N,43,45,Sialkot,36,35–49,Prefer not to say,Bachelor degree,House,Annual,64,22365,3,North office,0.3,2025-09,2025Q3,17.0,1.0
+D17-0246,2025-09-16,Village,142.0,39.0,7.0,C,34,45,Sialkot,29,25–34,Woman,Postgraduate,House,Annual,114,5756,4,Central office,0.4,2025-09,2025Q3,57.0,1.0
+D17-0168,2025-09-16,Village,102.0,42.0,9.0,C,46,46,Haripur,28,25–34,Man,Diploma,House,Annual,117,15069,4,Central office,0.4,2025-09,2025Q3,32.0,1.0
+D17-0130,2025-09-16,Village,75.0,46.0,9.0,C,37,50,Kasur,65,65–80,Woman,Postgraduate,House,Annual,25,18704,8,Central office,0.4,2025-09,2025Q3,15.0,1.0
+D17-0105,2025-09-17,Village,108.0,33.0,9.0,N,30,27,Multan,48,35–49,Woman,Primary or less,House,Monthly,104,7014,3,North office,0.3,2025-09,2025Q3,120.0,1.0
+D17-0269,2025-09-17,Metro,111.0,30.0,6.0,S,30,30,Kasur,48,35–49,Man,Postgraduate,Flat,Monthly,106,16193,2,South office,0.3,2025-09,2025Q3,141.0,0.0
+D17-0149,2025-09-19,Village,79.0,29.0,2.0,C,34,35,Sialkot,38,35–49,Woman,Primary or less,Portion,Monthly,79,6706,5,Central office,0.4,2025-09,2025Q3,152.0,0.0
+D17-0158,2025-09-20,Metro,149.0,28.0,7.0,S,35,36,Kasur,29,25–34,Nonbinary,Bachelor degree,House,Monthly,110,7175,4,South office,0.3,2025-09,2025Q3,170.0,0.0
+D17-0064,2025-09-20,Town,91.0,30.0,1.0,C,28,28,Haripur,29,25–34,Woman,Higher secondary,Flat,Annual,138,18797,7,Central office,0.4,2025-09,2025Q3,141.0,0.0
+D17-0199,2025-09-22,Metro,96.0,58.0,6.0,N,58,58,Sialkot,28,25–34,Man,Postgraduate,Portion,Monthly,145,21493,2,North office,0.3,2025-09,2025Q3,1.0,1.0
+D17-0205,2025-09-24,Town,75.0,49.0,5.0,C,49,55,Sialkot,45,35–49,Man,Primary or less,House,Annual,101,13077,3,Central office,0.4,2025-09,2025Q3,5.0,1.0
+D17-0146,2025-09-25,Metro,35.0,43.0,7.0,N,46,47,Sialkot,66,65–80,Woman,Postgraduate,Flat,Annual,107,8679,5,North office,0.3,2025-09,2025Q3,25.0,1.0
+D17-0160,2025-09-25,Town,110.0,34.0,9.0,C,37,32,Sialkot,55,50–64,Man,Primary or less,Flat,Annual,93,16266,5,Central office,0.4,2025-09,2025Q3,107.0,1.0
+D17-0210,2025-09-27,Metro,160.0,27.0,7.0,N,24,35,Haripur,22,18–24,Woman,Bachelor degree,House,Monthly,175,11170,6,North office,0.3,2025-09,2025Q3,178.0,0.0
+D17-0083,2025-09-27,Metro,101.0,17.0,9.0,S,10,16,Sialkot,42,35–49,Man,Higher secondary,Portion,Annual,68,15339,5,South office,0.3,2025-09,2025Q3,279.0,0.0
+D17-0055,2025-09-29,Town,164.0,29.0,9.0,S,27,27,Sialkot,35,35–49,Woman,Bachelor degree,House,Monthly,162,13790,6,South office,0.3,2025-09,2025Q3,152.0,0.0
+D17-0171,2025-09-29,Village,187.0,28.0,2.0,C,25,31,Haripur,32,25–34,Woman,Diploma,Flat,Monthly,91,19154,7,Central office,0.4,2025-09,2025Q3,170.0,0.0
+D17-0192,2025-09-30,Town,193.0,15.0,7.0,S,8,17,Multan,28,25–34,Woman,Diploma,Flat,Annual,166,3300,7,South office,0.3,2025-09,2025Q3,286.0,0.0
+D17-0147,2025-09-30,Metro,172.0,13.0,8.0,S,8,8,Multan,43,35–49,Man,Diploma,Portion,Monthly,220,8933,6,South office,0.3,2025-09,2025Q3,293.0,0.0
+D17-0073,2025-10-01,Village,192.0,24.0,2.0,S,20,18,Multan,40,35–49,Man,Postgraduate,House,Annual,111,13259,5,South office,0.3,2025-10,2025Q4,210.0,0.0
+D17-0211,2025-10-02,Metro,101.0,22.0,5.0,N,22,25,Multan,69,65–80,Woman,Diploma,House,Monthly,52,14447,5,North office,0.3,2025-10,2025Q4,235.0,0.0
+D17-0113,2025-10-02,Village,160.0,36.0,7.0,C,40,39,Sialkot,57,50–64,Woman,Primary or less,Portion,Monthly,94,19875,7,Central office,0.4,2025-10,2025Q4,87.0,1.0
+D17-0300,2025-10-03,Town,94.0,37.0,9.0,N,28,36,Kasur,64,50–64,Woman,Higher secondary,House,Annual,104,18408,3,North office,0.3,2025-10,2025Q4,73.0,1.0
+D17-0086,2025-10-03,Town,103.0,22.0,9.0,S,23,17,Multan,50,50–64,Man,Primary or less,House,Annual,47,6117,3,South office,0.3,2025-10,2025Q4,235.0,0.0
+D17-0225,2025-10-04,Town,157.0,20.0,4.0,S,22,26,Kasur,30,25–34,Man,Secondary,Portion,Annual,117,15813,5,South office,0.3,2025-10,2025Q4,258.0,0.0
+D17-0148,2025-10-05,Village,126.0,34.0,9.0,C,27,35,Sialkot,31,25–34,Man,Bachelor degree,House,Monthly,69,14473,5,Central office,0.4,2025-10,2025Q4,107.0,1.0
+D17-0179,2025-10-06,Town,142.0,24.0,1.0,C,23,26,Multan,56,50–64,Woman,Primary or less,Flat,Annual,102,5891,5,Central office,0.4,2025-10,2025Q4,210.0,0.0
+D17-0264,2025-10-06,Town,49.0,43.0,3.0,N,47,46,Kasur,58,50–64,Woman,Bachelor degree,Portion,Annual,97,14917,4,North office,0.3,2025-10,2025Q4,25.0,1.0
+D17-0163,2025-10-07,Metro,142.0,15.0,9.0,N,10,8,Multan,42,35–49,Woman,Postgraduate,House,Annual,113,11689,4,North office,0.3,2025-10,2025Q4,286.0,0.0
+D17-0036,2025-10-07,Village,158.0,38.0,4.0,C,31,39,Kasur,26,25–34,Prefer not to say,Secondary,Flat,Monthly,137,10194,4,Central office,0.4,2025-10,2025Q4,63.0,1.0
+D17-0173,2025-10-09,Town,104.0,34.0,3.0,S,39,30,Haripur,48,35–49,Man,Diploma,Flat,Annual,25,3386,4,South office,0.3,2025-10,2025Q4,107.0,1.0
+D17-0230,2025-10-10,Village,122.0,29.0,10.0,N,17,35,Kasur,42,35–49,Prefer not to say,Higher secondary,Flat,Monthly,89,20566,5,North office,0.3,2025-10,2025Q4,152.0,0.0
+D17-0245,2025-10-11,Metro,51.0,40.0,6.0,N,40,39,Kasur,49,35–49,Man,Higher secondary,Portion,Annual,48,6159,6,North office,0.3,2025-10,2025Q4,45.0,1.0
+D17-0008,2025-10-14,Village,,27.0,5.0,C,28,27,Multan,50,50–64,Man,Diploma,Portion,Monthly,111,4668,3,Central office,0.4,2025-10,2025Q4,178.0,0.0
+D17-0175,2025-10-15,Town,58.0,36.0,6.0,C,37,37,Kasur,34,25–34,Man,Postgraduate,Flat,Monthly,120,15018,2,Central office,0.4,2025-10,2025Q4,87.0,1.0
+D17-0059,2025-10-16,Village,86.0,,5.0,C,32,29,Sialkot,23,18–24,Prefer not to say,Secondary,House,Monthly,126,17577,5,Central office,0.4,2025-10,2025Q4,,
+D17-0284,2025-10-16,Village,123.0,34.0,8.0,N,35,36,Kasur,31,25–34,Woman,Diploma,House,Monthly,86,17587,3,North office,0.3,2025-10,2025Q4,107.0,1.0
+D17-0188,2025-10-17,Village,153.0,23.0,7.0,C,31,28,Multan,45,35–49,Woman,Diploma,House,Annual,81,3089,5,Central office,0.4,2025-10,2025Q4,224.0,0.0
+D17-0304,2025-10-17,Village,116.0,37.0,6.0,C,38,34,Sialkot,49,35–49,Prefer not to say,Bachelor degree,Flat,Annual,124,15170,4,Central office,0.4,2025-10,2025Q4,73.0,1.0
+D17-0271,2025-10-19,Village,63.0,43.0,7.0,S,32,42,Sialkot,56,50–64,Man,Diploma,House,Annual,52,9331,6,South office,0.3,2025-10,2025Q4,25.0,1.0
+D17-0228,2025-10-21,Village,136.0,26.0,10.0,N,17,23,Multan,29,25–34,Woman,Primary or less,Flat,Monthly,87,10633,6,North office,0.3,2025-10,2025Q4,187.0,0.0
+D17-0074,2025-10-21,Village,186.0,20.0,7.0,C,19,24,Kasur,20,18–24,Woman,Higher secondary,Flat,Monthly,179,17784,7,Central office,0.4,2025-10,2025Q4,258.0,0.0
+D17-0054,2025-10-22,Town,172.0,23.0,6.0,C,21,27,Haripur,38,35–49,Man,Postgraduate,Flat,Monthly,82,13976,3,Central office,0.4,2025-10,2025Q4,224.0,0.0
+D17-0050,2025-10-24,Village,55.0,40.0,1.0,S,41,46,Kasur,36,35–49,Woman,Bachelor degree,House,Monthly,94,18026,3,South office,0.3,2025-10,2025Q4,45.0,1.0
+D17-0157,2025-10-24,Metro,132.0,24.0,3.0,N,18,20,Kasur,46,35–49,Man,Postgraduate,House,Annual,61,2026,2,North office,0.3,2025-10,2025Q4,210.0,0.0
+D17-0189,2025-10-25,Town,159.0,26.0,2.0,N,38,20,Multan,60,50–64,Man,Primary or less,Portion,Annual,110,20285,2,North office,0.3,2025-10,2025Q4,187.0,0.0
+D17-0195,2025-10-26,Town,171.0,25.0,7.0,S,26,26,Kasur,56,50–64,Man,Postgraduate,House,Annual,148,9524,7,South office,0.3,2025-10,2025Q4,200.0,0.0
+D17-0272,2025-10-27,Metro,131.0,25.0,,C,21,25,Kasur,55,50–64,Man,Diploma,Flat,Monthly,150,16328,6,Central office,0.4,2025-10,2025Q4,200.0,0.0
+D17-0265,2025-10-28,Village,113.0,31.0,2.0,N,29,29,Sialkot,37,35–49,Man,Postgraduate,House,Monthly,102,11322,2,North office,0.3,2025-10,2025Q4,134.0,1.0
+D17-0137,2025-10-29,Town,191.0,21.0,7.0,N,31,18,Multan,21,18–24,Woman,Secondary,House,Monthly,79,18478,6,North office,0.3,2025-10,2025Q4,249.0,0.0
+D17-0177,2025-10-29,Village,73.0,44.0,,N,46,46,Multan,40,35–49,Woman,Diploma,House,Monthly,81,20343,2,North office,0.3,2025-10,2025Q4,19.0,1.0
+D17-0118,2025-10-30,Town,172.0,21.0,6.0,N,20,20,Multan,44,35–49,Man,Higher secondary,Portion,Annual,220,13108,7,North office,0.3,2025-10,2025Q4,249.0,0.0
+D17-0308,2025-10-30,Metro,71.0,36.0,4.0,N,33,39,Sialkot,51,50–64,Nonbinary,Diploma,Portion,Monthly,59,17228,3,North office,0.3,2025-10,2025Q4,87.0,1.0
+D17-0282,2025-11-03,Village,131.0,38.0,8.0,C,33,36,Multan,41,35–49,Woman,Postgraduate,House,Monthly,106,9469,5,Central office,0.4,2025-11,2025Q4,63.0,1.0
+D17-0033,2025-11-05,Town,98.0,43.0,7.0,C,39,48,Haripur,28,25–34,Man,Diploma,House,Monthly,82,6116,5,Central office,0.4,2025-11,2025Q4,25.0,1.0
+D17-0003,2025-11-07,Town,106.0,38.0,7.0,C,32,33,Kasur,43,35–49,Man,Diploma,Flat,Annual,117,21744,5,Central office,0.4,2025-11,2025Q4,63.0,1.0
+D17-0200,2025-11-07,Town,171.0,16.0,1.0,S,11,15,Multan,25,25–34,Woman,Primary or less,Flat,Annual,99,13329,6,South office,0.3,2025-11,2025Q4,282.0,0.0
+D17-0035,2025-11-09,Village,109.0,37.0,2.0,S,43,32,Multan,24,18–24,Woman,Diploma,Portion,Monthly,106,12049,6,South office,0.3,2025-11,2025Q4,73.0,1.0
+D17-0297,2025-11-11,Metro,163.0,26.0,1.0,N,23,27,Kasur,68,65–80,Man,Diploma,House,Annual,202,12877,3,North office,0.3,2025-11,2025Q4,187.0,0.0
+D17-0167,2025-11-13,Village,146.0,40.0,7.0,N,44,41,Multan,54,50–64,Man,Secondary,Flat,Monthly,119,12112,4,North office,0.3,2025-11,2025Q4,45.0,1.0
+D17-0241,2025-11-13,Metro,128.0,21.0,9.0,C,30,21,Kasur,41,35–49,Man,Secondary,House,Monthly,111,3896,7,Central office,0.4,2025-11,2025Q4,249.0,0.0
+D17-0162,2025-11-16,Town,121.0,35.0,8.0,S,34,36,Kasur,71,65–80,Woman,Bachelor degree,Portion,Monthly,110,11280,4,South office,0.3,2025-11,2025Q4,98.0,1.0
+D17-0247,2025-11-17,Metro,157.0,25.0,10.0,N,26,26,Multan,49,35–49,Man,Primary or less,Flat,Monthly,156,16522,5,North office,0.3,2025-11,2025Q4,200.0,0.0
+D17-0025,2025-11-17,Town,218.0,21.0,10.0,C,20,20,Kasur,52,50–64,Woman,Primary or less,House,Annual,168,3962,5,Central office,0.4,2025-11,2025Q4,249.0,0.0
+D17-0095,2025-11-17,Town,132.0,19.0,2.0,N,11,17,Multan,57,50–64,Woman,Higher secondary,House,Annual,106,17099,2,North office,0.3,2025-11,2025Q4,267.0,0.0
+D17-0067,2025-11-17,Metro,193.0,19.0,3.0,S,24,13,Multan,36,35–49,Man,Secondary,Portion,Annual,180,11818,6,South office,0.3,2025-11,2025Q4,267.0,0.0
+D17-0298,2025-11-17,Metro,180.0,18.0,5.0,C,11,26,Sialkot,45,35–49,Man,Secondary,Flat,Monthly,179,12542,5,Central office,0.4,2025-11,2025Q4,275.0,0.0
+D17-0101,2025-11-21,Metro,102.0,23.0,5.0,C,21,18,Sialkot,26,25–34,Man,Secondary,House,Annual,116,7690,4,Central office,0.4,2025-11,2025Q4,224.0,0.0
+D17-0258,2025-11-23,Metro,96.0,37.0,1.0,S,41,32,Kasur,21,18–24,Man,Secondary,Portion,Annual,122,17747,4,South office,0.3,2025-11,2025Q4,73.0,1.0
+D17-0216,2025-11-23,Village,179.0,22.0,2.0,N,38,16,Kasur,47,35–49,Woman,Higher secondary,House,Monthly,165,14605,7,North office,0.3,2025-11,2025Q4,235.0,0.0
+D17-0174,2025-11-25,Village,178.0,26.0,5.0,S,36,29,Kasur,54,50–64,Man,Primary or less,Portion,Monthly,158,23283,6,South office,0.3,2025-11,2025Q4,187.0,0.0
+D17-0165,2025-11-26,Metro,142.0,32.0,5.0,C,30,32,Multan,49,35–49,Woman,Secondary,House,Monthly,145,21118,4,Central office,0.4,2025-11,2025Q4,125.0,1.0
+D17-0260,2025-11-26,Metro,173.0,11.0,6.0,S,8,16,Multan,40,35–49,Woman,Higher secondary,Portion,Monthly,145,12997,4,South office,0.3,2025-11,2025Q4,301.0,0.0
+D17-0161,2025-11-27,Village,146.0,31.0,10.0,C,22,30,Multan,50,50–64,Man,Postgraduate,Flat,Annual,87,17729,4,Central office,0.4,2025-11,2025Q4,134.0,1.0
+D17-0014,2025-11-28,Village,78.0,49.0,8.0,S,58,48,Kasur,71,65–80,Man,Postgraduate,House,Annual,63,22900,3,South office,0.3,2025-11,2025Q4,5.0,1.0
+D17-0183,2025-11-28,Village,154.0,28.0,9.0,N,31,31,Haripur,56,50–64,Nonbinary,Higher secondary,Portion,Monthly,152,10950,3,North office,0.3,2025-11,2025Q4,170.0,0.0
+D17-0006,2025-11-28,Metro,123.0,21.0,6.0,C,10,30,Sialkot,63,50–64,Man,Primary or less,Portion,Annual,151,12285,5,Central office,0.4,2025-11,2025Q4,249.0,0.0
+D17-0007,2025-11-29,Metro,134.0,19.0,8.0,C,29,24,Sialkot,68,65–80,Woman,Secondary,Portion,Annual,91,11811,8,Central office,0.4,2025-11,2025Q4,267.0,0.0
+D17-0166,2025-12-02,Metro,161.0,24.0,3.0,C,29,22,Haripur,46,35–49,Man,Postgraduate,House,Monthly,57,15516,4,Central office,0.4,2025-12,2025Q4,210.0,0.0
+D17-0170,2025-12-03,Metro,160.0,25.0,1.0,C,31,26,Haripur,40,35–49,Man,Higher secondary,Portion,Annual,140,10849,4,Central office,0.4,2025-12,2025Q4,200.0,0.0
+D17-0288,2025-12-06,Village,96.0,49.0,3.0,C,56,48,Kasur,22,18–24,Woman,Higher secondary,Flat,Monthly,82,13783,4,Central office,0.4,2025-12,2025Q4,5.0,1.0
+D17-0156,2025-12-06,Village,85.0,40.0,8.0,C,45,33,Haripur,50,50–64,Woman,Primary or less,Portion,Monthly,131,2603,4,Central office,0.4,2025-12,2025Q4,45.0,1.0
+D17-0062,2025-12-12,Town,95.0,35.0,4.0,N,31,34,Kasur,58,50–64,Woman,Secondary,Portion,Annual,129,20826,4,North office,0.3,2025-12,2025Q4,98.0,1.0
+D17-0289,2025-12-12,Town,129.0,26.0,2.0,S,38,19,Haripur,55,50–64,Man,Higher secondary,House,Monthly,157,9408,5,South office,0.3,2025-12,2025Q4,187.0,0.0
+D17-0004,2025-12-12,Metro,,41.0,4.0,C,36,40,Kasur,64,50–64,Man,Bachelor degree,House,Annual,98,6712,3,Central office,0.4,2025-12,2025Q4,41.0,1.0
+D17-0178,2025-12-15,Metro,226.0,13.0,9.0,N,14,16,Multan,28,25–34,Woman,Postgraduate,House,Monthly,148,14961,3,North office,0.3,2025-12,2025Q4,293.0,0.0
+D17-0076,2025-12-18,Village,134.0,28.0,7.0,C,31,26,Kasur,60,50–64,Man,Secondary,House,Monthly,111,8546,2,Central office,0.4,2025-12,2025Q4,170.0,0.0
+D17-0229,2025-12-20,Town,108.0,44.0,10.0,C,37,47,Kasur,52,50–64,Woman,Higher secondary,House,Monthly,112,18054,5,Central office,0.4,2025-12,2025Q4,19.0,1.0
+D17-0232,2025-12-20,Town,78.0,39.0,6.0,S,42,45,Sialkot,34,25–34,Man,Secondary,Flat,Annual,59,8958,4,South office,0.3,2025-12,2025Q4,57.0,1.0
+D17-0206,2025-12-20,Town,218.0,13.0,10.0,N,16,12,Kasur,53,50–64,Woman,Secondary,Flat,Annual,173,12032,3,North office,0.3,2025-12,2025Q4,293.0,0.0
+D17-0201,2025-12-22,Village,69.0,45.0,3.0,S,49,46,Multan,48,35–49,Man,Diploma,Portion,Annual,79,7951,2,South office,0.3,2025-12,2025Q4,17.0,1.0
+D17-0242,2025-12-25,Town,112.0,30.0,4.0,N,40,31,Sialkot,42,35–49,Woman,Postgraduate,Portion,Monthly,125,13178,5,North office,0.3,2025-12,2025Q4,141.0,0.0
+D17-0061,2025-12-27,Town,213.0,26.0,8.0,C,29,22,Multan,36,35–49,Man,Diploma,Flat,Annual,183,16296,5,Central office,0.4,2025-12,2025Q4,187.0,0.0
+D17-0047,2025-12-28,Metro,203.0,22.0,10.0,N,16,22,Haripur,31,25–34,Woman,Secondary,Portion,Monthly,156,18928,3,North office,0.3,2025-12,2025Q4,235.0,0.0
+D17-0248,2025-12-29,Metro,53.0,35.0,5.0,C,19,31,Sialkot,51,50–64,Man,Higher secondary,Portion,Monthly,81,12976,3,Central office,0.4,2025-12,2025Q4,98.0,1.0
